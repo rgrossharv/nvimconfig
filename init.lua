@@ -41,3 +41,4 @@ require("lazy").setup({
     { import = "plugins" },
   },
 })
+require("templates")
